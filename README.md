@@ -12,7 +12,7 @@ A Streamlit app for managing student and teacher records and tracking student gr
 
 ## Screenshots
 
-Personal record details are redacted in these screenshots.
+These screenshots use sample records.
 
 ### Overview
 
