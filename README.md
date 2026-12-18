@@ -16,19 +16,19 @@ These screenshots use sample records.
 
 ### Overview
 
-![Overview dashboard](screenshots/overview.png)
+![Overview dashboard](screenshots/overview-sample.png)
 
 ### Student directory
 
-![Student directory](screenshots/students.png)
+![Student directory](screenshots/student-directory-sample.png)
 
 ### Student profile
 
-![Student profile](screenshots/profile.png)
+![Student profile](screenshots/student-profile-sample.png)
 
 ### Register a student
 
-![Student registration form](screenshots/register-student.png)
+![Student registration form](screenshots/register-student-sample.png)
 
 ## Run locally
 
